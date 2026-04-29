@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+﻿import { useMemo } from "react";
 import { usePermissions } from "../../hooks/usePermissions";
 import { useSession } from "../../hooks/useSession";
 import L from "../L";
@@ -182,6 +182,146 @@ export const buildRawMenu = (): AppMenuItem[] => [
     permissionName: "Pages.DemoUiComponents",
     icon: "element-1",
     route: "/app/admin/demo-ui-components",
+  },
+  {
+    id: "Payments",
+    title: L("Payments"),
+    permissionName: "Pages.Payments",
+    icon: "abstract-26",
+    route: "/app/admin/sales/payments",
+  },
+  {
+    id: "SaleItems",
+    title: L("SaleItems"),
+    permissionName: "Pages.SaleItems",
+    icon: "abstract-26",
+    route: "/app/admin/sales/saleItems",
+  },
+  {
+    id: "Sales",
+    title: L("Sales"),
+    permissionName: "Pages.Sales",
+    icon: "abstract-26",
+    route: "/app/admin/sales/sales",
+  },
+  {
+    id: "Shifts",
+    title: L("Shifts"),
+    permissionName: "Pages.Shifts",
+    icon: "abstract-26",
+    route: "/app/admin/shifts/shifts",
+  },
+  {
+    id: "Customers",
+    title: L("Customers"),
+    permissionName: "Pages.Customers",
+    icon: "abstract-26",
+    route: "/app/admin/customers/customers",
+  },
+  {
+    id: "Purchases",
+    title: L("Purchases"),
+    icon: "abstract-14",
+    children: [
+  {
+    id: "PurchaseOrderItems",
+    title: L("PurchaseOrderItems"),
+    permissionName: "Pages.PurchaseOrderItems",
+    icon: "abstract-26",
+    route: "/app/admin/purchases/purchaseOrderItems",
+  },
+  {
+    id: "PurchaseOrders",
+    title: L("PurchaseOrders"),
+    permissionName: "Pages.PurchaseOrders",
+    icon: "abstract-26",
+    route: "/app/admin/purchases/purchaseOrders",
+  },
+  {
+    id: "Suppliers",
+    title: L("Suppliers"),
+    permissionName: "Pages.Suppliers",
+    icon: "abstract-26",
+    route: "/app/admin/purchases/suppliers",
+  },
+    ],
+  },
+  {
+    id: "Stocks",
+    title: L("Stocks"),
+    permissionName: "Pages.Stocks",
+    icon: "abstract-26",
+    route: "/app/admin/stocks/stocks",
+  },
+  {
+    id: "Products",
+    title: L("Products"),
+    permissionName: "Pages.Products",
+    icon: "abstract-26",
+    route: "/app/admin/products/products",
+  },
+  {
+    id: "PricingRule",
+    title: L("PricingRule"),
+    icon: "abstract-14",
+    children: [
+  {
+    id: "StockTransfers",
+    title: L("StockTransfers"),
+    permissionName: "Pages.StockTransfers",
+    icon: "abstract-26",
+    route: "/app/admin/stocks/stockTransfers",
+  },
+  {
+    id: "StockMovements",
+    title: L("StockMovements"),
+    permissionName: "Pages.StockMovements",
+    icon: "abstract-26",
+    route: "/app/admin/stocks/stockMovements",
+  },
+  {
+    id: "ProductVariants",
+    title: L("ProductVariants"),
+    permissionName: "Pages.ProductVariants",
+    icon: "abstract-26",
+    route: "/app/admin/products/productVariants",
+  },
+  {
+    id: "TaxRates",
+    title: L("TaxRates"),
+    permissionName: "Pages.TaxRates",
+    icon: "abstract-26",
+    route: "/app/admin/pricingRule/taxRates",
+  },
+  {
+    id: "DiscountRules",
+    title: L("DiscountRules"),
+    permissionName: "Pages.DiscountRules",
+    icon: "abstract-26",
+    route: "/app/admin/pricingRule/discountRules",
+  },
+    ],
+  },
+  {
+    id: "Company",
+    title: L("Company"),
+    icon: "abstract-14",
+    children: [
+  {
+    id: "Stores",
+    title: L("Stores"),
+    permissionName: "Pages.Stores",
+    icon: "abstract-26",
+    route: "/app/admin/company/stores",
+  },
+  {
+    id: "CompanySettings",
+    title: L("CompanySettings"),
+    permissionName: "Pages.CompanySettings",
+    icon: "abstract-26",
+    route: "/app/admin/company/companySettings",
+  },
+    ],
   },
 ];
 

@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+﻿import React, { Suspense } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { Spin } from "antd";
 
@@ -143,6 +143,57 @@ const ConnectionFailed = React.lazy(
 const InstallPage = React.lazy(() => import("../pages/system/install"));
 
 const DashboardRedirect = React.lazy(() => import("./DashboardRedirect"));
+const Payments = React.lazy(
+  () => import("../pages/admin/sales/payments"),
+);
+const SaleItems = React.lazy(
+  () => import("../pages/admin/sales/saleItems"),
+);
+const Sales = React.lazy(
+  () => import("../pages/admin/sales/sales"),
+);
+const Shifts = React.lazy(
+  () => import("../pages/admin/shifts/shifts"),
+);
+const Customers = React.lazy(
+  () => import("../pages/admin/customers/customers"),
+);
+const PurchaseOrderItems = React.lazy(
+  () => import("../pages/admin/purchases/purchaseOrderItems"),
+);
+const PurchaseOrders = React.lazy(
+  () => import("../pages/admin/purchases/purchaseOrders"),
+);
+const Suppliers = React.lazy(
+  () => import("../pages/admin/purchases/suppliers"),
+);
+const StockTransfers = React.lazy(
+  () => import("../pages/admin/stocks/stockTransfers"),
+);
+const StockMovements = React.lazy(
+  () => import("../pages/admin/stocks/stockMovements"),
+);
+const Stocks = React.lazy(
+  () => import("../pages/admin/stocks/stocks"),
+);
+const ProductVariants = React.lazy(
+  () => import("../pages/admin/products/productVariants"),
+);
+const Products = React.lazy(
+  () => import("../pages/admin/products/products"),
+);
+const TaxRates = React.lazy(
+  () => import("../pages/admin/pricingRule/taxRates"),
+);
+const DiscountRules = React.lazy(
+  () => import("../pages/admin/pricingRule/discountRules"),
+);
+const Stores = React.lazy(
+  () => import("../pages/admin/company/stores"),
+);
+const CompanySettings = React.lazy(
+  () => import("../pages/admin/company/companySettings"),
+);
 
 const LoadingSpinner = () => (
   <div
@@ -242,6 +293,23 @@ const AppRouter = () => {
                 path="admin/entity-changes/:entityTypeFullName/:entityId"
                 element={<EntityChanges />}
               />
+            <Route path="admin/sales/payments" element={<Payments />} />
+            <Route path="admin/sales/saleItems" element={<SaleItems />} />
+            <Route path="admin/sales/sales" element={<Sales />} />
+            <Route path="admin/shifts/shifts" element={<Shifts />} />
+            <Route path="admin/customers/customers" element={<Customers />} />
+            <Route path="admin/purchases/purchaseOrderItems" element={<PurchaseOrderItems />} />
+            <Route path="admin/purchases/purchaseOrders" element={<PurchaseOrders />} />
+            <Route path="admin/purchases/suppliers" element={<Suppliers />} />
+            <Route path="admin/stocks/stockTransfers" element={<StockTransfers />} />
+            <Route path="admin/stocks/stockMovements" element={<StockMovements />} />
+            <Route path="admin/stocks/stocks" element={<Stocks />} />
+            <Route path="admin/products/productVariants" element={<ProductVariants />} />
+            <Route path="admin/products/products" element={<Products />} />
+            <Route path="admin/pricingRule/taxRates" element={<TaxRates />} />
+            <Route path="admin/pricingRule/discountRules" element={<DiscountRules />} />
+            <Route path="admin/company/stores" element={<Stores />} />
+            <Route path="admin/company/companySettings" element={<CompanySettings />} />
             </Route>
           </Route>
 
